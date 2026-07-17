@@ -1,0 +1,77 @@
+.dashboard-shell {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.summary-row {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 1rem;
+}
+
+.panel-card {
+  padding: 1.5rem;
+  border-radius: 1rem;
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+.panel-title h3 {
+  margin: 0 0 1rem;
+}
+
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.kpi-item {
+  padding: 1rem;
+  background: rgba(148, 163, 184, 0.08);
+  border-radius: 0.85rem;
+}
+
+.insights-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.insight-item {
+  padding: 1rem;
+  border-radius: 0.85rem;
+  background: rgba(148, 163, 184, 0.08);
+}
+
+.task-tag {
+  border-radius: 999px;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+}
+
+.task-tag.done {
+  background: #22c55e;
+  color: #0f172a;
+}
+
+.task-tag.review {
+  background: #f97316;
+  color: #0f172a;
+}
+
+.task-tag.in-progress {
+  background: #0ea5e9;
+  color: #0f172a;
+}
+
+@media (max-width: 840px) {
+  .summary-row {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
